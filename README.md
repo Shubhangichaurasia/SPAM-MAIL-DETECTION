@@ -1,118 +1,139 @@
-# SPAM-MAIL-DETECTION NAIVES BAYES
-📌 Overview
-This project implements a Spam Mail Detector using the Gaussian Naive Bayes algorithm. It uses the UCI Spambase Dataset to train a machine learning model that classifies emails as Spam or **Not Spam **.
+# Spam Mail Detection using Naive Bayes
 
-The project also includes a custom function that converts raw email text into Spambase-style numerical features, allowing users to test the trained model with their own email messages.
+A machine learning project that detects whether an email is **Spam** or **Not Spam (Ham)** using the **Gaussian Naive Bayes** algorithm.
 
-🚀 Features
-Load and preprocess the Spambase dataset
-Assign meaningful feature names
-Split data into training and testing sets
-Train a Gaussian Naive Bayes classifier
-Predict spam and non-spam emails
-Evaluate model performance
-Generate a Confusion Matrix
-Display Accuracy and Classification Report
-Test custom email messages
-📂 Dataset
-This project uses the Spambase Dataset from the UCI Machine Learning Repository.
+## Overview
 
-Dataset includes:
+This project is built on the **UCI Spambase Dataset** and trains a classifier to predict whether an email message is spam. It also includes a custom function to convert raw email text into Spambase-style numerical features, so you can test the model with your own email content.
 
-4,601 email samples
-57 input features
-1 target column
-Binary classification:
-0 → Not Spam (Ham)
-1 → Spam
-🛠️ Technologies Used
-Python
-Pandas
-NumPy
-Scikit-learn
-Matplotlib
-📊 Workflow
-Load the Spambase dataset
-Read feature names from spambase.names
-Assign column names
-Split data into training and testing sets
-Train a Gaussian Naive Bayes model
-Predict test samples
-Evaluate accuracy
-Generate a classification report
-Display the confusion matrix
-Predict whether a custom email is spam
-🤖 Machine Learning Model
-Algorithm: Gaussian Naive Bayes
+## Features
 
-Evaluation Metrics
-Accuracy Score
-Precision
-Recall
-F1-Score
-Confusion Matrix
-📁 Project Structure
-spam-mail-detector/
-│── Naive_Bayes.ipynb
+* Loads and preprocesses the Spambase dataset
+* Assigns meaningful feature names from `spambase.names`
+* Splits data into training and testing sets
+* Trains a **Gaussian Naive Bayes** classifier
+* Predicts spam and non-spam emails
+* Evaluates model performance
+* Displays:
+
+  * Accuracy score
+  * Classification report
+  * Confusion matrix
+* Supports testing with custom email messages
+
+## Dataset
+
+This project uses the **Spambase Dataset** from the **UCI Machine Learning Repository**.
+
+Dataset details:
+
+* **4,601** email samples
+* **57** input features
+* **1** target column
+* Binary classification:
+
+  * `0` → Not Spam (Ham)
+  * `1` → Spam
+
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Jupyter Notebook
+
+## Machine Learning Model
+
+**Algorithm Used:** Gaussian Naive Bayes
+
+**Evaluation Metrics:**
+
+* Accuracy Score
+* Precision
+* Recall
+* F1-Score
+* Confusion Matrix
+
+## Project Structure
+
+```bash
+SPAM-MAIL-DETECTION/
+│── Navies Bayes (2).ipynb
 │── spambase.data
 │── spambase.names
 │── README.md
-▶️ How to Run
-1. Clone the repository
-git clone https://github.com/your-username/spam-mail-detector.git
-2. Install dependencies
+```
+
+## How to Run
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Shubhangichaurasia/SPAM-MAIL-DETECTION.git
+cd SPAM-MAIL-DETECTION
+```
+
+### 2. Install dependencies
+
+```bash
 pip install pandas numpy matplotlib scikit-learn
-3. Place the dataset files
-Download:
+```
 
-spambase.data
-spambase.names
-and keep them in the project folder.
+### 3. Keep dataset files in the project folder
 
-4. Update the file paths
-Replace
+Make sure these files are present in the same directory as the notebook:
 
-data = pd.read_csv(r"C:\Users\aasth\Downloads\spambase\spambase.data")
-with
+* `spambase.data`
+* `spambase.names`
 
-data = pd.read_csv("spambase.data")
-Similarly replace
+### 4. Open the notebook
 
-with open(r"C:\Users\aasth\Downloads\spambase\spambase.names")
-with
-
-with open("spambase.names")
-5. Open the notebook
+```bash
 jupyter notebook
-Run all cells.
+```
 
-📈 Output
+Then open `Navies Bayes (2).ipynb` and run all cells.
+
+## Output
+
 The notebook generates:
 
-Model Accuracy
-Classification Report
-Confusion Matrix
-Prediction for a custom email
-📚 Libraries Used
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
+* Model accuracy
+* Classification report
+* Confusion matrix
+* Prediction for custom email input
 
-from sklearn.model_selection import train_test_split
-from sklearn.naive_bayes import GaussianNB
-from sklearn.metrics import (
-    accuracy_score,
-    confusion_matrix,
-    classification_report,
-    ConfusionMatrixDisplay
-)
-🎯 Learning Outcomes
+## Example Workflow
+
+1. Load the dataset
+2. Read feature names from `spambase.names`
+3. Assign column names
+4. Split the data
+5. Train the Gaussian Naive Bayes model
+6. Evaluate predictions
+7. Test a custom email message
+
+## Learning Outcomes
+
 This project demonstrates:
 
-Data preprocessing
-Feature engineering
-Text classification
-Naive Bayes algorithm
-Binary classification
-Model evaluation
-Spam detection using machine learning
+* Data preprocessing
+* Feature engineering
+* Text classification
+* Naive Bayes algorithm
+* Binary classification
+* Model evaluation
+* Spam detection using machine learning
+
+## Future Improvements
+
+* Try other classification algorithms like SVM, Logistic Regression, or Random Forest
+* Improve feature extraction from raw email text
+* Add a web app or Streamlit interface
+* Compare model performance across multiple algorithms
+
+## Author
+
+**Shubhangi Chaurasia**
